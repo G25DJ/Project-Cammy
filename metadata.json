@@ -1,0 +1,8 @@
+{
+  "name": "Sentinel AI Remote Security",
+  "description": "A sophisticated remote security camera application featuring IP-restricted access and real-time AI threat detection using Gemini 2.5 Flash.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
